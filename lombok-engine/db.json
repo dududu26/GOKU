@@ -1,0 +1,34 @@
+{
+  "users": [
+    {
+      "username": "",
+      "password": ""
+    },
+    {
+      "username": "duha",
+      "password": "dudu"
+    },
+    {
+      "username": "dudu",
+      "password": "dudu"
+    }
+  ],
+  "projects": [
+    {
+      "owner": "dudu",
+      "subdomain": "toko2",
+      "wa": "",
+      "rekening": "",
+      "local_port": "4567",
+      "deploy_at": "11 May 15:20"
+    },
+    {
+      "owner": "dudu",
+      "subdomain": "res",
+      "wa": "",
+      "rekening": "",
+      "local_port": "4567",
+      "deploy_at": "11 May 15:30"
+    }
+  ]
+}
